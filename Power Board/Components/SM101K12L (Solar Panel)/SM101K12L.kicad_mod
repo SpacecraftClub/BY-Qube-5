@@ -1,0 +1,115 @@
+(footprint "SM101K12L"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 22.5 -17.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "19f80c14-9448-492c-88a9-80f8680baa9c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SM101K12L"
+		(at 22.5 -16 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f2cf5b60-9a10-42a6-9738-4618a02913f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9cc75eb0-b615-44c5-9753-898b81b7e49b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2be719bb-a3eb-4f4f-8d83-f356328831eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start 0 -32)
+		(end 45 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "60db249b-f772-4290-b711-a1d5751228ab")
+	)
+	(fp_rect
+		(start -0.8 -32.6)
+		(end 45.6 0.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "65b85f08-20da-45b9-a347-3939cc08f54a")
+	)
+	(fp_rect
+		(start 0.6 -31.4)
+		(end 44.4 -0.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d5f75cf4-7761-4185-87cd-9b13609728d4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 22.5 -14.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8f30783b-52fc-48e7-bab5-d13625930021")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd circle
+		(at 42 -16)
+		(size 3 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a1da6f6e-83d1-41ac-a16a-ec37c90862bd")
+	)
+	(pad "2" smd circle
+		(at 3 -16)
+		(size 3 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "02486f3c-cad3-4a73-b556-033c3c53e6dd")
+	)
+	(embedded_fonts no)
+)
