@@ -5189,7 +5189,7 @@
 		)
 		(uuid "e1150a57-31c8-478b-8385-6917aadc97fc")
 	)
-	(text "3.3V regulator"
+	(text "3.3V LDO regulator"
 		(exclude_from_sim no)
 		(at 206.248 62.23 0)
 		(effects
@@ -5198,6 +5198,16 @@
 			)
 		)
 		(uuid "372e83fd-8a86-4c72-9c39-d5614221e2a5")
+	)
+	(text "3.3V Switching regulator"
+		(exclude_from_sim no)
+		(at 157.48 115.316 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "71e3b2a1-edb2-4581-a797-61fb251aa73a")
 	)
 	(junction
 		(at 137.16 26.67)
@@ -5610,6 +5620,12 @@
 			(uuid "9cc494ab-fca2-4c06-ab9e-3795f3599c0b")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "C?")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "C?")
@@ -5692,6 +5708,12 @@
 			(uuid "f1269e5c-dd53-4ce4-8f54-f14f28fc4b9c")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "J16")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "J16")
@@ -5774,6 +5796,12 @@
 			(uuid "374fc3c3-9606-4a2b-92e0-48f60fa2f7d8")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "J14")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "J14")
@@ -5851,6 +5879,12 @@
 			(uuid "7efe0cd3-9b4c-4955-8986-db4af5725761")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "#PWR012")
@@ -5929,6 +5963,12 @@
 			(uuid "1c6dd719-62de-4a5b-9391-4793edc955f1")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "#PWR019")
@@ -6010,6 +6050,12 @@
 			(uuid "50587ba9-aa77-42f7-b3af-0dd016d2595a")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "C?")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "C?")
@@ -6090,6 +6136,12 @@
 			(uuid "299366d4-b5a0-420b-8684-a8a8dd6dbf98")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "SC2")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "SC2")
@@ -6168,6 +6220,12 @@
 			(uuid "075923fa-7851-4331-9867-45b392980195")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "#PWR013")
@@ -6250,6 +6308,12 @@
 			(uuid "f2edd64a-6ea0-4a8c-b981-addeabefca70")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "J17")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "J17")
@@ -6338,6 +6402,12 @@
 			(uuid "f311bb96-7b68-46a3-8b51-40d0bed2bada")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "J13")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "J13")
@@ -6414,6 +6484,12 @@
 			)
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "G2")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "G2")
@@ -6492,6 +6568,12 @@
 			(uuid "6b4d80e7-450d-4cd9-9fad-792251be2d64")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "#PWR017")
@@ -6619,6 +6701,12 @@
 			(uuid "a17156fd-0349-42d4-b4e4-95bf295d0dfc")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "U1")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "U1")
@@ -6710,6 +6798,12 @@
 			(uuid "02b3bca7-2916-4352-88b1-351668d05e99")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "U7")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "U7")
@@ -6824,6 +6918,12 @@
 			(uuid "004094e3-9562-4cf6-8ad5-5cf98467ffa5")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "J18")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "J18")
@@ -6905,6 +7005,12 @@
 			(uuid "2cbe669e-b69f-44f0-a7e3-ac545d2a864f")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "C?")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "C?")
@@ -6987,6 +7093,12 @@
 			(uuid "f0ddf5de-8c70-400d-8e84-36854adc2620")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "J15")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "J15")
@@ -7065,6 +7177,12 @@
 			(uuid "e3acdbb2-380a-4db2-a8dd-c3961693ae88")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "#PWR014")
@@ -7143,6 +7261,12 @@
 			(uuid "29413dde-f470-4507-ac57-e25494ac691c")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "#PWR016")
@@ -7226,6 +7350,12 @@
 			(uuid "19ab9d8b-0366-46c2-8bcc-be420b0ad291")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "J10")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "J10")
@@ -7304,6 +7434,12 @@
 			(uuid "20595c03-4197-42bc-a130-a093dcb1a038")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "#PWR021")
@@ -7387,6 +7523,12 @@
 			(uuid "21955f2e-e362-4ca1-bd44-e5b29581f602")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "J12")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "J12")
@@ -7465,6 +7607,12 @@
 			(uuid "445fd408-6797-4de4-81c0-7f8611953078")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "#PWR015")
@@ -7548,6 +7696,12 @@
 			(uuid "6a0cba0d-fd7a-4549-86b0-be3df7d317ba")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "J11")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "J11")
@@ -7558,7 +7712,7 @@
 	)
 	(symbol
 		(lib_id "MIC23050-SYML-TR_sym:MIC23050-SYML-TR")
-		(at 144.78 134.62 0)
+		(at 140.97 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7569,7 +7723,7 @@
 		(fields_autoplaced yes)
 		(uuid "ebd7f63a-911d-4204-b37c-6692f145fe27")
 		(property "Reference" "U5"
-			(at 172.72 124.46 0)
+			(at 168.91 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7579,7 +7733,7 @@
 			)
 		)
 		(property "Value" "MIC23050-SYML-TR"
-			(at 172.72 127 0)
+			(at 168.91 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7589,7 +7743,7 @@
 			)
 		)
 		(property "Footprint" "MIC23050:MLF-8_ML_MCH"
-			(at 144.78 134.62 0)
+			(at 140.97 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7601,7 +7755,7 @@
 			)
 		)
 		(property "Datasheet" "MIC23050-SYML-TR"
-			(at 144.78 134.62 0)
+			(at 140.97 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7613,7 +7767,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 144.78 134.62 0)
+			(at 140.97 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7651,6 +7805,12 @@
 			(uuid "c7b4d0d1-2afe-4ff7-ac93-c9711ad87e10")
 		)
 		(instances
+			(project "26-27_power_board"
+				(path "/5c55b6e7-d727-469e-b897-5c3cacef95d4"
+					(reference "U5")
+					(unit 1)
+				)
+			)
 			(project "Power Board"
 				(path "/cb6fb7b5-312a-4945-a7b5-f290745416ca"
 					(reference "U5")
@@ -7664,4 +7824,5 @@
 			(page "2")
 		)
 	)
+	(embedded_fonts no)
 )
