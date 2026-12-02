@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "BQ24650") (type "KiCad") (uri "${KIPRJMOD}/Components/BQ24650 (Solar Power Point Tracking)/BQ24650.kicad_sym") (options "") (descr ""))
+)
