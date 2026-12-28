@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LTC4121") (type "KiCad") (uri "${KIPRJMOD}/Components/LTC4121EUD_4_2_PBF") (options "") (descr ""))
+)
